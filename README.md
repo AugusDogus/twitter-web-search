@@ -1,6 +1,6 @@
 <h1 align="center">Twitter Web Search</h1>
 
-<p align="center">Select text. Search the web.</p>
+<p align="center">Replace Ask Grok with Web Search in Twitter’s text selection menu.</p>
 
 <p align="center">
   <a href="https://github.com/AugusDogus/twitter-web-search/releases/latest">Download</a> ·
